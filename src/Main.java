@@ -304,31 +304,29 @@ public final class Main {
     }
 
     private void showMidGameMenu(Player player) {
-        boolean[] spentExtraTime = new boolean[characters.size()];
+    boolean[] spentExtraTime = new boolean[characters.size()];
 
-        while (true) {
-            showRelationshipStatus(player);
-            System.out.println("You can still spend extra time with each character.");
-            System.out.println("1. Talk to Aira");
-            System.out.println("2. Talk to Liana");
-            System.out.println("3. Talk to Kai");
-            System.out.println("4. Talk to Noah");
-            System.out.println("5. View Status");
-            System.out.println("6. Continue");
+    while (true) {
+        System.out.println("You can still spend extra time with each character.");
+        System.out.println("1. Talk to Aira");
+        System.out.println("2. Talk to Liana");
+        System.out.println("3. Talk to Kai");
+        System.out.println("4. Talk to Noah");
+        System.out.println("5. View Status");
+        System.out.println("6. Continue");
 
-            int choice = readNumberInRange("Enter your choice: ", 1, 6);
+        int choice = readNumberInRange("Enter your choice: ", 1, 6);
 
-            switch (choice) {
-                case 1, 2, 3, 4 -> playExtraTalk(player, choice - 1, spentExtraTime);
-                case 5 -> showRelationshipStatus(player);
-                case 6 -> {
-                    return;
-                }
-                default -> throw new IllegalStateException("Unexpected mid-game choice.");
+        switch (choice) {
+            case 1, 2, 3, 4 -> playExtraTalk(player, choice - 1, spentExtraTime);
+            case 5 -> showRelationshipStatus(player);
+            case 6 -> {
+                return;
             }
+            default -> throw new IllegalStateException("Unexpected mid-game choice.");
         }
     }
-
+}
     private void playExtraTalk(Player player, int characterIndex, boolean[] spentExtraTime) {
         RomanceCharacter character = characters.get(characterIndex);
 
