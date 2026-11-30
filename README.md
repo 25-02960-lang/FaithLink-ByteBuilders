@@ -19,7 +19,7 @@ builds relationship points with characters, and reaches different endings.
 <ul>
   <li>Player name input</li>
   <li>Console-based menu and story choices</li>
-  <li>Two romance characters: Aira and Liana</li>
+  <li>Four romance characters: Aira, Liana, Kai and Noah</li>
   <li>Relationship point system</li>
   <li>Multiple endings: Romance, Friendship, or Independent</li>
   <li>Input validation for incorrect choices</li>
@@ -38,6 +38,8 @@ FaithLink-ByteBuilders/
 │   ├── RomanceCharacter.java
 │   ├── Aira.java
 │   ├── Liana.java
+│   ├── Kai.java
+│   ├── Noah.java
 │   ├── Scene.java
 │   ├── Choice.java
 │   └── ChoiceTone.java
