@@ -39,6 +39,31 @@ The project was developed to provide a short interactive story while demonstrati
 | Play Again | The player can start a new playthrough after an ending. |
 
 ---
+## Game Screenshots
+
+### 1. Main Menu and Game Instructions
+
+The player can start the game, read the instructions, or exit.
+
+![Main menu and game instructions](screenshots/ChatGPT%20Image%20Nov%2030,%202026,%2008_40_03%20PM.png)
+
+### 2. Character Conversations
+
+The player meets the characters and selects numbered replies.
+
+![Character conversations](screenshots/ChatGPT%20Image%20Nov%2030,%202026,%2008_40_13%20PM.png)
+
+### 3. Relationship Points
+
+The player can check their relationship points with each character.
+
+![Relationship points](screenshots/ChatGPT%20Image%20Nov%2030,%202026,%2008_40_18%20PM.png)
+
+### 4.  Game Ending
+
+The player receives an ending based on their relationship points with the chosen character.
+
+![Thank-you message](screenshots/ChatGPT%20Image%20Nov%2030,%202026,%2008_42_39%20PM.png)
 
 ## OOP Principles Applied
 
@@ -367,12 +392,16 @@ The chosen character receives 3 additional points when selected at the end.
 
 ## Acknowledgment
 
-Created as an educational project for our Object-Oriented Programming course. We thank our instructor, Ma'am Fatima, our classmates, families, and everyone who supported our team.
+FaithLink was created as part of our Object-Oriented Programming course. We are grateful to Ma'am Fatima for guiding us as we learned to turn our ideas into a working Java program.
+
+We also thank our classmates, families, and everyone who encouraged us throughout this project.
 
 ---
 
 ## 💛 Thank You!
 
-Thank you, Ma'am Fatima, for your guidance and support.
+Every choice begins a story, and ours would not have been possible without the people who supported us along the way.
 
-**Thank you for exploring FaithLink!**
+Thank you, Ma'am Fatima, for your guidance and patience.
+
+**— Byte Builders**
