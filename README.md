@@ -21,7 +21,7 @@ builds relationship points with characters, and reaches different endings.
   <li>Console-based menu and story choices</li>
   <li>Four romance characters: Aira, Liana, Kai and Noah</li>
   <li>Relationship point system</li>
-  <li>Multiple endings: Romance, Friendship, or Independent</li>
+  <li>Multiple endings</li>
   <li>Input validation for incorrect choices</li>
   <li>Replay and exit options</li>
 </ul>
