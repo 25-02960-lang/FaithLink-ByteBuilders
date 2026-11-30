@@ -8,7 +8,7 @@ Meet four characters, make choices, and discover where your story leads.
 
 ## Project Description
 
-FaithLink is a Java console-based story game. The player enters a name, meets four characters, and chooses replies during conversations. These choices affect relationship points and the ending.
+FaithLink is a Java console-based, choice-based romance story game. The player enters a name, meets four characters, and chooses replies during conversations. These choices affect relationship points and help determine the ending.
 
 The four characters are **Aira, Liana, Kai, and Noah**. The game does not ask the player to select a gender, and every player can choose any character.
 
@@ -16,11 +16,11 @@ The four characters are **Aira, Liana, Kai, and Noah**. The game does not ask th
 
 ## Problem Analysis
 
-Some simple story games give players limited choices or fixed outcomes. This can make the story feel the same each time it is played.
+Some simple story games have limited choices or fixed outcomes. This can make the story feel the same each time it is played.
 
 FaithLink gives the player choices during conversations. These choices affect relationship points and help determine the ending. The player can also choose any of the four characters.
 
-The project was created as a short interactive story and as a way to demonstrate Java and object-oriented programming concepts.
+The project was developed to provide a short interactive story while demonstrating Java and object-oriented programming principles.
 
 ---
 
@@ -99,7 +99,7 @@ In `Choice.java`, the program calls:
 return character.respondTo(tone) + System.lineSeparator() + pointMessage;
 ```
 
-The response depends on the actual character object.
+The response depends on the actual character.
 
 ### 🧩 Abstraction
 
@@ -145,6 +145,8 @@ FaithLink/
 - `.gitignore` tells Git which files to ignore.
 - `README.md` contains the project documentation.
 - `run-faithlink.bat` compiles and runs the game on Windows.
+
+---
 
 ## Main Class Roles
 
@@ -261,7 +263,7 @@ The project uses Java's standard library:
 - `Scanner` reads the player's input.
 - `List` stores characters and scene choices.
 - `Map` connects character names to relationship points.
-- `LinkedHashMap` keeps the scores in the order the characters were added.
+- `LinkedHashMap` keeps scores in the order the characters were added.
 - `Collection` and `Collections` help manage groups of data and provide a read-only view of the scores.
 
 The project does not require an external third-party library.
@@ -296,6 +298,40 @@ java -cp out Main
 
 ---
 
+## Sample Output and Highlights
+
+### Main Menu
+
+```text
+=== FaithLink ===
+A Choice-Based Romance Story Game
+1. Start Game
+2. Instructions
+3. Exit
+```
+
+### Relationship Status
+
+```text
+--- Check Relationship Points ---
+Aira: 12 points
+Liana: 10 points
+Kai: 4 points
+Noah: 5 points
+```
+
+### Input Validation
+
+If a player enters a number outside the available choices, the program asks again:
+
+```text
+Your reply: 4
+Please enter a number from 1 to 3.
+Your reply:
+```
+
+---
+
 ## Game Endings
 
 The chosen character receives 3 additional points when selected at the end.
@@ -313,3 +349,30 @@ The chosen character receives 3 additional points when selected at the end.
 - The game runs in the console.
 - Dialogue and responses are written in advance.
 - The game does not use a database, AI-generated replies, online multiplayer, or saved player progress.
+
+---
+
+## Team Members
+
+**Byte Builders — Team 8**
+
+| Name | SR-Code | GitHub Username |
+|---|---|---|
+| Harvie S. Dela Roca | 25-08177 | 25-08177-pixel |
+| Gabriel U. Leyma | 25-02960 | 25-02960-lang |
+| Joana Marie Pol | 25-03719 | Joana20-coder |
+| Mark Liester M. Verdadero | 25-02351 | Liester374 |
+
+---
+
+## Acknowledgment
+
+Created as an educational project for our Object-Oriented Programming course. We thank our instructor, Ma'am Fatima, our classmates, families, and everyone who supported our team.
+
+---
+
+## 💛 Thank You!
+
+Thank you, Ma'am Fatima, for your guidance and support.
+
+**Thank you for exploring FaithLink!**
